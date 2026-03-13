@@ -1,0 +1,55 @@
+package com.kh.variable;
+
+public class Variable {
+	public void 바지를저장하는기능() {
+		String 옷장 = "긴바지";
+		String 행거 = "반바지";
+		System.out.println(행거);
+	}
+
+	
+	public void findlunchMenu() {
+		System.out.println("-- 변수를 사용하기 전 --");
+		System.out.println("메뉴판 > ");
+		System.out.println("1. 트리플치즈버거(15452)");
+		System.out.println("2. 빅맥세트(8397)");
+		System.out.println("3. 슈슈버거세트(9210)");
+		
+		System.out.println("트리플치즈버거 4개 주문");
+		System.out.println(15452 * 4 + "원 입니다.");
+		System.out.println("빅맥 9개 주문");
+		System.out.println(8397 * 9 + "원 입니다.");
+		System.out.println("슈슈버거세트 4개 주문");
+		System.out.println(9870 * 4 + "원입니다.");
+		System.out.println("----------------------");
+		
+		System.out.println("----------------------");
+		System.out.println("변수를 사용해 봅시다!");
+		String setOne = "KH아카데미표 슈슈버거 세트";
+		int setOnePrice = 9800;
+		String setTwo = "KH아카데미표 비크매크 세트";
+		int setTwoPrice = 8800;
+		
+		System.out.println("메뉴판 > ");
+		System.out.println(setOne + ", 가격 : " + setOnePrice);
+		System.out.println(setTwo + ", 가격 : " + setTwoPrice);
+		
+		System.out.println(setOne + "를 10개 시켰습니다.");
+		System.out.println((setOnePrice * 10) + "원 입니다.");
+		System.out.println(setTwo + "를 5개 시켰습니다.");
+		System.out.println((setTwoPrice * 5) + "원 입니다.");
+		
+		public void declareVariable() {
+			int price; 
+			
+			
+			
+		}
+			
+		
+		
+	
+		
+		
+		
+}

@@ -1,0 +1,14 @@
+package com.kh.second;
+
+public class run {
+
+	public static void main(String[] args) {
+		
+		printMyName();
+		printcontroller pc = new printcontroller();
+		pc.printMyName();
+	
+	
+	}
+
+}

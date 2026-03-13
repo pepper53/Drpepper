@@ -1,0 +1,9 @@
+package com.kh.constant;
+
+public class Constant {
+	public static void main(String[] args) {
+		System.out.print(7);
+		System.out.print(-7);
+	}
+
+}

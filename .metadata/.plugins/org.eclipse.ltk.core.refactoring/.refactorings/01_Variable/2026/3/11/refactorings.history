@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;01_Variable/src/com/kh/variable/variable.java&apos; to &apos;Variable.java&apos;" description="Rename resource &apos;variable.java&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/com/kh/variable/variable.java" name="Variable.java" stamp="1773365337253" updateReferences="true"/>
+</session>

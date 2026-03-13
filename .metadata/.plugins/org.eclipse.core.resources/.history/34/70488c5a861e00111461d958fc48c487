@@ -1,0 +1,27 @@
+package com.kh.variable;
+
+public class Variable {
+	public void 바지를저장하는기능() {
+		String 옷장 = "긴바지";
+		String 행거 = "반바지";
+		System.out.println(행거);
+	}
+
+	
+	public void findlunchMenu() {
+		System.out.println("-- 변수를 사용하기 전 --");
+		System.out.println("메뉴판 > ");
+		System.out.println("트리플치즈버거(15452)");
+		System.out.println("빅맥세트(8397)");
+		System.out.println("1955버거(11111)");
+		
+		System.out.println("트리플치즈버거 4개 주문");
+		System.out.println(15452 * 4 + "원 입니다.");
+		System.out.println("빅맥 9개 주문");
+		System.out.println(8397 * 9 + "원 입니다.");
+		System.out.println("1955버거 4개 주문");
+		System.out.println(11111 * 4 + "원입니다.");
+		System.out.println("----------------------");
+		
+	}
+}
